@@ -1,0 +1,4 @@
+repository "FireSon@tj_b4f8cdd8_4f5a_4458_b14d_b202916f27c1@cloud.cn"
+  path "/"
+    smartbranch "/main"     
+     
